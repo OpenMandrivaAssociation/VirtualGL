@@ -10,7 +10,7 @@
 
 Name:		VirtualGL
 Summary:	A toolkit for displaying OpenGL applications to thin clients
-Version:	3.1.4
+Version:	3.1.5
 Release:	1
 Group:		Networking/Other
 License:	wxWindows Library License v3.1
