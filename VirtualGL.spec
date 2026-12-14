@@ -22,6 +22,7 @@ Source0:	https://github.com/VirtualGL/virtualgl/releases/download/%{version}/Vir
 #Patch1:         %{name}-redhatpathsfix.patch
 # fix for bz1088475
 Patch2:         %{name}-redhatlibexecpathsfix.patch
+BuildRequires:	make
 BuildRequires:	cmake
 BuildRequires:	glibc-devel
 BuildRequires:	fltk-devel
